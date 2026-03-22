@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "dashboard": "डैशबोर्ड",
+    "leads": "लीड्स",
+    "customers": "ग्राहक",
+    "pipeline": "पाइपलाइन",
+    "aiHub": "AI हब",
+    "aiTools": "AI टूल्स",
+    "automation": "ऑटोमेशन",
+    "analytics": "एनालिटिक्स",
+    "notifications": "सूचनाएं",
+    "settings": "सेटिंग्स"
+  },
+  "common": {
+    "logout": "लॉगआउट",
+    "lightMode": "लाइट मोड",
+    "darkMode": "डार्क मोड",
+    "save": "बदलाव सहेजें",
+    "generate": "AI से जनरेट करें",
+    "generating": "जनरेट हो रहा है...",
+    "search": "खोजें...",
+    "cancel": "रद्द करें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "add": "जोड़ें",
+    "close": "बंद करें",
+    "submit": "सबमिट",
+    "loading": "लोड हो रहा है..."
+  },
+  "dashboard": {
+    "title": "डैशबोर्ड अवलोकन",
+    "subtitle": "वापस स्वागत है! आपकी बिक्री की स्थिति यहाँ है।",
+    "totalLeads": "कुल लीड्स",
+    "totalCustomers": "कुल ग्राहक",
+    "dealsClosed": "सौदे पूरे हुए",
+    "revenue": "कुल राजस्व",
+    "revenueChart": "राजस्व रुझान",
+    "salesChart": "बिक्री प्रदर्शन",
+    "recentActivity": "हाल की गतिविधि"
+  },
+  "leads": {
+    "title": "लीड प्रबंधन",
+    "subtitle": "अपनी बिक्री लीड्स को प्रबंधित और ट्रैक करें",
+    "addLead": "लीड जोड़ें",
+    "name": "नाम",
+    "company": "कंपनी",
+    "status": "स्थिति",
+    "score": "AI स्कोर",
+    "value": "मूल्य",
+    "source": "स्रोत"
+  },
+  "customers": {
+    "title": "ग्राहक प्रबंधन",
+    "subtitle": "आपके मूल्यवान ग्राहक और उनकी गतिविधि"
+  },
+  "pipeline": {
+    "title": "बिक्री पाइपलाइन",
+    "subtitle": "अपने बिक्री चरणों में सौदों को ट्रैक करें"
+  },
+  "aiHub": {
+    "title": "AI संचार हब",
+    "subtitle": "AI सहायता से बिक्री सामग्री बनाएं"
+  },
+  "aiTools": {
+    "title": "AI टूल्स",
+    "subtitle": "50+ AI-संचालित टूल्स आपकी बिक्री उत्पादकता बढ़ाने के लिए",
+    "categories": {
+      "all": "सभी",
+      "sales": "बिक्री",
+      "email": "ईमेल",
+      "marketing": "मार्केटिंग",
+      "leads": "लीड्स",
+      "communication": "संचार",
+      "productivity": "उत्पादकता",
+      "research": "अनुसंधान",
+      "dataManagement": "डेटा प्रबंधन",
+      "gamification": "गैमिफिकेशन",
+      "socialMedia": "सोशल मीडिया",
+      "reporting": "रिपोर्टिंग",
+      "customerSuccess": "ग्राहक सफलता"
+    }
+  },
+  "automation": {
+    "title": "ऑटोमेशन सेंटर",
+    "subtitle": "अपनी बिक्री वर्कफ़्लो को स्वचालित करें"
+  },
+  "analytics": {
+    "title": "एनालिटिक्स",
+    "subtitle": "अंतर्दृष्टि और प्रदर्शन मेट्रिक्स"
+  },
+  "notifications": {
+    "title": "सूचनाएं",
+    "subtitle": "नवीनतम अलर्ट से अपडेट रहें"
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "subtitle": "अपनी खाता प्राथमिकताएं प्रबंधित करें",
+    "profile": "प्रोफ़ाइल सेटिंग्स",
+    "fullName": "पूरा नाम",
+    "email": "ईमेल",
+    "role": "भूमिका",
+    "password": "पासवर्ड बदलें",
+    "currentPassword": "वर्तमान पासवर्ड",
+    "newPassword": "नया पासवर्ड",
+    "confirmPassword": "पासवर्ड की पुष्टि",
+    "updatePassword": "पासवर्ड अपडेट करें",
+    "language": "भाषा",
+    "theme": "डार्क मोड",
+    "themeDesc": "डार्क और लाइट थीम के बीच टॉगल करें"
+  }
+}

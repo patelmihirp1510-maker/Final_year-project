@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "leads": "Leads",
+    "customers": "Customers",
+    "pipeline": "Pipeline",
+    "aiHub": "AI Hub",
+    "aiTools": "AI Tools",
+    "automation": "Automation",
+    "analytics": "Analytics",
+    "notifications": "Notifications",
+    "aiAgent": "AI Agent",
+    "dataImport": "Data Import",
+    "admin": "Admin Panel",
+    "leadCapture": "Lead Capture",
+    "emailCampaign": "Email Campaign",
+    "scheduleMeeting": "Meetings",
+    "smartReminders": "Reminders",
+    "whatsapp": "WhatsApp",
+    "calling": "Calling",
+    "gamification": "Gamification",
+    "dataCleaning": "Data Cleaning",
+    "feedback": "Feedback",
+    "fileSecurity": "File Security",
+    "contactVerification": "Verification",
+    "help": "Help & Guides",
+    "settings": "Settings"
+  },
+  "common": {
+    "logout": "Logout",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "save": "Save Changes",
+    "generate": "Generate with AI",
+    "generating": "Generating...",
+    "search": "Search...",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "submit": "Submit",
+    "loading": "Loading..."
+  },
+  "dashboard": {
+    "title": "Dashboard Overview",
+    "subtitle": "Welcome back! Here's what's happening with your sales.",
+    "totalLeads": "Total Leads",
+    "totalCustomers": "Total Customers",
+    "dealsClosed": "Deals Closed",
+    "revenue": "Revenue Generated",
+    "revenueChart": "Revenue Trend",
+    "salesChart": "Sales Performance",
+    "recentActivity": "Recent Activity"
+  },
+  "leads": {
+    "title": "Lead Management",
+    "subtitle": "Manage and track your sales leads",
+    "addLead": "Add Lead",
+    "name": "Name",
+    "company": "Company",
+    "status": "Status",
+    "score": "AI Score",
+    "value": "Value",
+    "source": "Source"
+  },
+  "customers": {
+    "title": "Customer Management",
+    "subtitle": "Your valued customers and their activity"
+  },
+  "pipeline": {
+    "title": "Sales Pipeline",
+    "subtitle": "Track deals across your sales stages"
+  },
+  "aiHub": {
+    "title": "AI Communication Hub",
+    "subtitle": "Generate sales content with AI assistance"
+  },
+  "aiTools": {
+    "title": "AI Tools",
+    "subtitle": "50+ AI-powered tools to boost your sales productivity",
+    "categories": {
+      "all": "All",
+      "sales": "Sales",
+      "email": "Email",
+      "marketing": "Marketing",
+      "leads": "Leads",
+      "communication": "Communication",
+      "productivity": "Productivity",
+      "research": "Research",
+      "dataManagement": "Data Management",
+      "gamification": "Gamification",
+      "socialMedia": "Social Media",
+      "reporting": "Reporting",
+      "customerSuccess": "Customer Success"
+    }
+  },
+  "automation": {
+    "title": "Automation Center",
+    "subtitle": "Automate your sales workflows"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "subtitle": "Insights and performance metrics"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "subtitle": "Stay updated with the latest alerts"
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account preferences",
+    "profile": "Profile Settings",
+    "fullName": "Full Name",
+    "email": "Email",
+    "role": "Role",
+    "password": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "updatePassword": "Update Password",
+    "language": "Language",
+    "theme": "Dark Mode",
+    "themeDesc": "Toggle between dark and light theme"
+  }
+}

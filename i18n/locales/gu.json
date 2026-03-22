@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "dashboard": "ડેશબોર્ડ",
+    "leads": "લીડ્સ",
+    "customers": "ગ્રાહકો",
+    "pipeline": "પાઇપલાઇન",
+    "aiHub": "AI હબ",
+    "aiTools": "AI ટૂલ્સ",
+    "automation": "ઓટોમેશન",
+    "analytics": "એનાલિટિક્સ",
+    "notifications": "સૂચનાઓ",
+    "settings": "સેટિંગ્સ"
+  },
+  "common": {
+    "logout": "લૉગઆઉટ",
+    "lightMode": "લાઇટ મોડ",
+    "darkMode": "ડાર્ક મોડ",
+    "save": "ફેરફારો સાચવો",
+    "generate": "AI થી જનરેટ કરો",
+    "generating": "જનરેટ થઈ રહ્યું છે...",
+    "search": "શોધો...",
+    "cancel": "રદ કરો",
+    "delete": "કાઢી નાખો",
+    "edit": "સંપાદિત કરો",
+    "add": "ઉમેરો",
+    "close": "બંધ કરો",
+    "submit": "સબમિટ",
+    "loading": "લોડ થઈ રહ્યું છે..."
+  },
+  "dashboard": {
+    "title": "ડેશબોર્ડ ઝાંખી",
+    "subtitle": "પાછા આવો! તમારા વેચાણની સ્થિતિ અહીં છે।",
+    "totalLeads": "કુલ લીડ્સ",
+    "totalCustomers": "કુલ ગ્રાહકો",
+    "dealsClosed": "સોદા પૂર્ણ",
+    "revenue": "કુલ આવક",
+    "revenueChart": "આવક ટ્રેન્ડ",
+    "salesChart": "વેચાણ પ્રદર્શન",
+    "recentActivity": "તાજેતરની પ્રવૃત્તિ"
+  },
+  "leads": {
+    "title": "લીડ વ્યવસ્થાપન",
+    "subtitle": "તમારી વેચાણ લીડ્સને મેનેજ અને ટ્રેક કરો",
+    "addLead": "લીડ ઉમેરો",
+    "name": "નામ",
+    "company": "કંપની",
+    "status": "સ્થિતિ",
+    "score": "AI સ્કોર",
+    "value": "મૂલ્ય",
+    "source": "સ્ત્રોત"
+  },
+  "customers": {
+    "title": "ગ્રાહક વ્યવસ્થાપન",
+    "subtitle": "તમારા મૂલ્યવાન ગ્રાહકો અને તેમની પ્રવૃત્તિ"
+  },
+  "pipeline": {
+    "title": "વેચાણ પાઇપલાઇન",
+    "subtitle": "તમારા વેચાણ તબક્કાઓમાં સોદા ટ્રેક કરો"
+  },
+  "aiHub": {
+    "title": "AI સંદેશાવ્યવહાર હબ",
+    "subtitle": "AI સહાયથી વેચાણ સામગ્રી બનાવો"
+  },
+  "aiTools": {
+    "title": "AI ટૂલ્સ",
+    "subtitle": "50+ AI-સંચાલિત ટૂલ્સ તમારી વેચાણ ઉત્પાદકતા વધારવા માટે",
+    "categories": {
+      "all": "બધા",
+      "sales": "વેચાણ",
+      "email": "ઈમેલ",
+      "marketing": "માર્કેટિંગ",
+      "leads": "લીડ્સ",
+      "communication": "સંદેશાવ્યવહાર",
+      "productivity": "ઉત્પાદકતા",
+      "research": "સંશોધન",
+      "dataManagement": "ડેટા વ્યવસ્થાપન",
+      "gamification": "ગેમિફિકેશન",
+      "socialMedia": "સોશિયલ મીડિયા",
+      "reporting": "રિપોર્ટિંગ",
+      "customerSuccess": "ગ્રાહક સફળતા"
+    }
+  },
+  "automation": {
+    "title": "ઓટોમેશન સેન્ટર",
+    "subtitle": "તમારા વેચાણ વર્કફ્લોને સ્વચાલિત કરો"
+  },
+  "analytics": {
+    "title": "એનાલિટિક્સ",
+    "subtitle": "આંતરદૃષ્ટિ અને પ્રદર્શન મેટ્રિક્સ"
+  },
+  "notifications": {
+    "title": "સૂચનાઓ",
+    "subtitle": "નવીનતમ ચેતવણીઓ સાથે અપડેટ રહો"
+  },
+  "settings": {
+    "title": "સેટિંગ્સ",
+    "subtitle": "તમારી ખાતા પસંદગીઓ મેનેજ કરો",
+    "profile": "પ્રોફાઇલ સેટિંગ્સ",
+    "fullName": "પૂરું નામ",
+    "email": "ઈમેલ",
+    "role": "ભૂમિકા",
+    "password": "પાસવર્ડ બદલો",
+    "currentPassword": "વર્તમાન પાસવર્ડ",
+    "newPassword": "નવો પાસવર્ડ",
+    "confirmPassword": "પાસવર્ડ ખાતરી",
+    "updatePassword": "પાસવર્ડ અપડેટ કરો",
+    "language": "ભાષા",
+    "theme": "ડાર્ક મોડ",
+    "themeDesc": "ડાર્ક અને લાઇટ થીમ વચ્ચે ટૉગલ કરો"
+  }
+}
